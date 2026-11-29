@@ -48,6 +48,44 @@ Mã truy cập trong ngày hiện ở trang Quản lý > Cài đặt.
 cd backend && php artisan test --coverage
 ```
 
+## Tính năng và ảnh chụp
+
+### Khách hàng
+
+**Trang chủ**
+
+![Trang chủ](docs/assets/01-trang-chu.png)
+
+**Đặt lịch thành công**
+
+![Đặt lịch thành công](docs/assets/02-dat-lich-thanh-cong.png)
+
+**Lịch của tôi**
+
+![Lịch của tôi](docs/assets/03-lich-cua-toi.png)
+
+### Quản lý
+
+**Lịch đặt phòng**
+
+![Lịch đặt phòng](docs/assets/04-lich-phong-admin.png)
+
+**Quản lý booking**
+
+![Quản lý booking](docs/assets/05-quan-ly-booking.png)
+
+**Thống kê**
+
+![Thống kê](docs/assets/06-thong-ke.png)
+
+**Phòng và giá**
+
+![Phòng và giá](docs/assets/07-phong-va-gia.png)
+
+**Cài đặt**
+
+![Cài đặt](docs/assets/08-cai-dat.png)
+
 ## Thành viên nhóm
 
 | Thành viên | GitHub | Phụ trách |
