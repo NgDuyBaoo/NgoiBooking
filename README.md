@@ -55,6 +55,10 @@ cd backend && php artisan test --coverage
 | Đoàn Vĩnh Khang | [@vinhkhang2302](https://github.com/vinhkhang2302) |
 | Nguyễn Duy Bảo | [@NgDuyBaoo](https://github.com/NgDuyBaoo) |
 
+## Demo Video
+
+[Watch Full Project Demo Video](https://github.com/NgDuyBaoo/NgoiBooking/releases/tag/v1.0-demo)
+
 ## Tài liệu
 - [Đặc tả yêu cầu](docs/dac-ta-yeu-cau.md)
 - [Kiến trúc](docs/kien-truc.md) · [Database](docs/database.md) · [API](docs/api.md)
