@@ -52,8 +52,8 @@ cd backend && php artisan test --coverage
 
 | Thành viên | GitHub | Phụ trách |
 |---|---|---|
-| [Họ tên của bạn] | [@vinhkhang2302](https://github.com/vinhkhang2302) | [Phần việc đã thống nhất] |
-| [Họ tên thành viên] | [@NgDuyBaoo](https://github.com/NgDuyBaoo) | [Phần việc đã thống nhất] |
+| Đoàn Vĩnh Khang | [@vinhkhang2302](https://github.com/vinhkhang2302) |
+| Nguyễn Duy Bảo | [@NgDuyBaoo](https://github.com/NgDuyBaoo) |
 
 ## Tài liệu
 - [Đặc tả yêu cầu](docs/dac-ta-yeu-cau.md)
